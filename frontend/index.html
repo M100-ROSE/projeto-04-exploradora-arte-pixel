@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exploradora de Arte Pixel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="apiWarn" class="api-warn hidden">Aviso: API não alcançável. Exibindo dados mock.</div>
+  <header>
+    <h1>🎨 Exploradora de Arte Pixel</h1>
+  </header>
+  <main id="app">
+    <nav>
+      <a href="#" data-section="lista">Lista de Artes</a>
+      <a href="#" data-section="detalhe">Detalhes da Arte</a>
+      <a href="#" data-section="criar">Criar Arte</a>
+      <a href="#" data-section="galeria">Galeria de Destaques</a>
+      <a href="#" data-section="exportar">Exportar Arte</a>
+    </nav>
+    <section id="lista" class="card"></section>
+    <section id="detalhe" class="card hidden"></section>
+    <section id="criar" class="card hidden"></section>
+    <section id="galeria" class="card hidden"></section>
+    <section id="exportar" class="card hidden"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

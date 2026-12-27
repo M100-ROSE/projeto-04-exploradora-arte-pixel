@@ -1,0 +1,145 @@
+:root {
+  --primary: #6c5ce7;
+  --bg: #fafafa;
+  --text: #333;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#apiWarn {
+  background: #ffcc80;
+  color: #3e2723;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+header {
+  background: var(--primary);
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav {
+  margin: 1rem 0;
+  padding: 0 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--primary);
+}
+
+.card {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.card.hidden,
+.hidden {
+  display: none;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+.arte-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 0.5rem 0;
+  background: #f9f9f9;
+}
+
+.arte-card .meta {
+  color: #666;
+  font-size: 0.9em;
+}
+
+.arte-card .acoes {
+  margin-top: 0.5rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn, .btn-curtir, .btn-ver, .btn-curtir2, .btn-export {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 4px;
+  background: var(--primary);
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn-ver {
+  background: #4a90d9;
+}
+
+.btn-curtir2 {
+  background: #d9534f;
+}
+
+.btn-export {
+  background: #5cb85c;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+input, textarea, button {
+  margin: 0.4rem 0.5rem 0.4rem 0;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+input:focus, textarea:focus, button:focus {
+  outline: 2px solid var(--primary);
+}
+
+.comentarios li {
+  margin: 0.2rem 0;
+}
+
+.cor {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-right: 4px;
+  border: 1px solid #999;
+}
+
+code {
+  background: #f0f0f0;
+  padding: 0.2rem;
+}
+
+form {
+  margin: 1rem 0;
+}
+
+footer {
+  text-align: center;
+  margin: 2rem 0 1rem;
+  color: #777;
+}

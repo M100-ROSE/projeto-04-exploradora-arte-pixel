@@ -1,0 +1,64 @@
+# Node.js
+node_modules/
+dist/
+.next/
+.env
+.env.*
+.env.local
+.env.development
+.env.test
+.env.production
+!.env.example
+.vite
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# .NET
+bin/
+obj/
+*.user
+*.vspscc
+
+# PHP / Laravel
+vendor/
+storage/
+logs/
+bootstrap/cache/
+.env
+!.env.example
+!.env.example.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.coverage
+htmlcov/
+.pytest_cache/
+*.egg-info/
+*.egg
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Data / Local
+data/
+backend/data/
+**/data/*.json
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / Editor
+*.swp
+*~
+.idea/
+.vscode/

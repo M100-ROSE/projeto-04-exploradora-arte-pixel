@@ -1,0 +1,12 @@
+# Go
+/bin/
+*.exe
+*.test
+*.out
+/server
+
+# Data
+data/*.json
+
+# OS
+.DS_Store
